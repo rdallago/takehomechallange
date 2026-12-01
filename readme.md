@@ -1,6 +1,7 @@
 # API de Notificaciones - Desafío Técnico Full Stack
 
-[![Maven Package](https://github.com/rdallago/takehomechallange/actions/workflows/maven-publish.yml/badge.svg?branch=main)](https://github.com/rdallago/takehomechallange/actions/workflows/maven-publish.yml)
+[![CI - Java Maven](https://github.com/rdallago/takehomechallange/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rdallago/takehomechallange/actions/workflows/ci.yml)
+
 
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/rdallago/takehomechallange/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/rdallago/takehomechallange/tree/main)
 [![Coverage Status](https://coveralls.io/repos/github/rdallago/takehomechallange/badge.svg?branch=main)](https://coveralls.io/github/rdallago/takehomechallange?branch=main)
